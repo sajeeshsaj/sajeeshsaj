@@ -1,16 +1,24 @@
-## Hi there 👋
+# Sajeesh Satheesan
 
-<!--
-**sajeeshsaj/sajeeshsaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO, BRO & BRO GROUP** — Haripad, Kerala, India
 
-Here are some ideas to get you started:
+Human-Led. AI-Automated. Founder-Controlled.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+BRO & BRO GROUP helps businesses with:
+
+- **AI automation** — systems that follow up, capture leads and remove repeated manual work, with human approval in control
+- **Websites** — business websites that bring enquiries
+- **AI education** — practical AI training for teams
+- **AI orchestration & enterprise functions** — BAIOS (Bro&Bro AI Operating System) and organisation systems built over years
+
+Serving Kerala, India and online clients worldwide.
+
+## Connect
+
+- Website: https://muse.ai/s/bro-bro-group-website-xgxk79xuxlafxre0/YBK5Vzy_JVxqu2ffwgmvBJny5jxhwS0zao5zAwytFew
+- Instagram: DM **"AI"** to [@sajeeshsaligahpd](https://www.instagram.com/sajeeshsaligahpd)
+- YouTube: [BRO & BRO GROUP — Sajeesh Satheesan](https://youtube.com/@sajeeshsatheesan-d2s)
+
+## Featured work
+
+- **BAIOS** — Bro&Bro AI Operating System: governance, architecture and AI orchestration baseline
